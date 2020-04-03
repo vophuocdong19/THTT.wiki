@@ -1,0 +1,1 @@
+-Hi chương trình xin được bắt đầu chào các thành viên THTT
